@@ -1,0 +1,17 @@
+# Local database (it's rebuilt from data/accounts.csv)
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env
